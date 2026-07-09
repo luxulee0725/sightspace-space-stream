@@ -1,0 +1,7 @@
+torch
+ultralytics
+transformers
+pillow
+numpy
+opencv-python
+imageio-ffmpeg
